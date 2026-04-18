@@ -1,0 +1,7 @@
+{
+  "name": "@codesec-test/util-core-js",
+  "version": "1.0.0",
+  "description": "Low-level primitives for the codesec-test 3-tier JS chain",
+  "main": "index.js",
+  "license": "MIT"
+}
